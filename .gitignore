@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Streamlit
+.streamlit/
+
+# Excel Data (Optional: Uncomment to exclude data file)
+# sales_data_daily.xlsx
+
+# Mac
+.DS_Store
+
+# Vercel
+.vercel
